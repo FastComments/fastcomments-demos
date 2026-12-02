@@ -1,0 +1,850 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="robots" content="noindex, nofollow"/>
+<title>The Great Atom Debate with Paul Halpern - New Books Network (FastComments demo)</title>
+<link rel="icon" href="./assets/favicon.png" type="image/png"/>
+<link rel="stylesheet" href="https://use.typekit.net/eka8rgx.css"/>
+<link rel="stylesheet" href="https://use.typekit.net/qiy8lzf.css"/>
+<link rel="stylesheet" href="./site.css"/>
+<link rel="stylesheet" href="./demo.css"/>
+</head>
+<body class="font-body current-site-default">
+<div class="fc-demo-bar">
+<img src="https://fastcomments.com/images/svg/v2/logo.svg" alt="FastComments" width="26" height="30"/>
+<p>FastComments demo for New Books Network: a copy of the December 1 episode page with FastComments in place of Disqus. The comments are samples and the listeners are made up. You start as a guest, who comments with a name and email and no password. Use the Login button to comment as a signed-in NBN listener, or the language menu to switch the comments to Spanish.</p>
+<div class="fc-demo-bar__controls">
+<label for="fc-reader">Listener</label>
+<select id="fc-reader">
+<option value="guest" selected>Guest</option>
+<option value="sso">Signed in with an NBN login</option>
+</select>
+</div>
+</div>
+<div class="c-site-wrapper-container">
+<div class="c-alert-global py-2 px-5">
+<div class="c-alert-global__inner text-md font-sans text-center text-white">
+<p><a href="#">Support Kritika</a> | <a href="#">Support H-Net</a> | <a href="#">Buy Books Here</a> | Join the <a href="#">NBN</a> and <a href="#">NBN en Español</a> on Patreon | Visit <a href="#">New Books Network en Español</a>!</p>
+</div>
+</div>
+<div class="c-header c-header--default has-alert">
+<div class="c-header__top-container px-5">
+<div class="c-header__top container mx-auto">
+<div class="c-social-links">
+<a class="o-link c-social-links__item" href="#">
+<span class="o-icon o-icon--md">
+<svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.7662 3.28904C1.36575 3.37576 0.2626 4.47014 0.153553 5.86902C0.0723865 6.91025 0 8.11592 0 9.10449C0 10.0931 0.0723865 11.2988 0.153553 12.34C0.2626 13.7388 1.36575 14.8332 2.7662 14.9199C4.26406 15.0127 6.40255 15.1045 9 15.1045C11.5975 15.1045 13.736 15.0127 15.2338 14.9199C16.6343 14.8332 17.7374 13.7388 17.8465 12.34C17.9276 11.2988 18 10.0931 18 9.10449C18 8.11592 17.9276 6.91025 17.8465 5.86902C17.7374 4.47014 16.6343 3.37576 15.2338 3.28904C13.736 3.19628 11.5975 3.10449 9 3.10449C6.40255 3.10449 4.26406 3.19628 2.7662 3.28904ZM11.064 8.48034L8.66603 6.88174C8.16765 6.54946 7.5 6.90676 7.5 7.50578V10.703C7.5 11.302 8.16765 11.6593 8.66603 11.327L11.064 9.72842C11.5093 9.43157 11.5093 8.77719 11.064 8.48034Z" fill="#101010"></path>
+</svg>
+</span>
+</a>
+<a class="o-link c-social-links__item" href="#">
+<span class="o-icon o-icon--md">
+<svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.829542 0.767578L5.22939 7.11352L0.801758 12.273H1.79824L5.67462 7.7558L8.80664 12.273H12.1977L7.5503 5.57015L11.6715 0.767578H10.675L7.10507 4.92786L4.22061 0.767578H0.829542ZM2.29494 1.55935H3.85281L10.7321 11.4811H9.17421L2.29494 1.55935Z" fill="#101010"></path>
+</svg>
+</span>
+</a>
+<a class="o-link c-social-links__item" href="#">
+<span class="o-icon o-icon--md">
+<svg width="16" height="16" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#ffffff"><path d="M17,3H7C4.791,3,3,4.791,3,7v10c0,2.209,1.791,4,4,4h5.621v-6.961h-2.343v-2.725h2.343V9.309 c0-2.324,1.421-3.591,3.495-3.591c0.699-0.002,1.397,0.034,2.092,0.105v2.43h-1.428c-1.13,0-1.35,0.534-1.35,1.322v1.735h2.7 l-0.351,2.725h-2.365V21H17c2.209,0,4-1.791,4-4V7C21,4.791,19.209,3,17,3z" fill="#ffffff"></path></svg>
+</span>
+</a>
+<a class="o-link c-social-links__item c-social-links__item--with-text" href="#">
+<span class="o-icon o-icon--md">
+<svg width="15" height="11" viewBox="0 0 15 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="2.06055" height="10.959" fill="#1F2432"></rect>
+<circle cx="7.45044" cy="4.1355" r="4.1355" fill="#1F2432"></circle>
+</svg>
+<span>Support Us on Patreon</span>
+</span>
+</a>
+</div>
+<div class="c-header__top--nav">
+<div class="c-top-nav">
+<a class="o-link c-top-nav__item" href="#">
+<span>Pitch a Book!</span>
+</a>
+<a class="o-link c-top-nav__item" href="#">
+<span>Hosts</span>
+</a>
+<a class="o-link c-top-nav__item" href="#">
+<span>Subscribe</span>
+</a>
+<a class="o-link c-top-nav__item" href="#">
+<span>Newsletter</span>
+</a>
+<a class="o-link c-top-nav__item" href="#">
+<span>YouTube</span>
+</a>
+<a class="o-link c-top-nav__item" href="#">
+<span>Store</span>
+</a>
+<a class="o-link c-top-nav__item" href="#">
+<span>Archive</span>
+</a>
+</div>
+<div class="c-language-toggle js-toggle">
+<div class="flex items-center gap-1">
+<svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M7.57322 12.1699C10.0716 12.1699 12.097 10.0806 12.097 7.50325C12.097 4.92593 10.0716 2.83659 7.57322 2.83659C5.07479 2.83659 3.04941 4.92593 3.04941 7.50325C3.04941 10.0806 5.07479 12.1699 7.57322 12.1699ZM7.57322 13.3366C10.6963 13.3366 13.228 10.7249 13.228 7.50325C13.228 4.28159 10.6963 1.66992 7.57322 1.66992C4.45018 1.66992 1.91846 4.28159 1.91846 7.50325C1.91846 10.7249 4.45018 13.3366 7.57322 13.3366Z" fill="#101010"></path>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M8.56094 11.1063C8.97866 10.2445 9.26966 8.97224 9.26966 7.50325C9.26966 6.03427 8.97866 4.76204 8.56094 3.90021C8.10939 2.96861 7.69484 2.83659 7.57323 2.83659C7.45162 2.83659 7.03707 2.96861 6.58552 3.90021C6.16781 4.76204 5.8768 6.03427 5.8768 7.50325C5.8768 8.97224 6.16781 10.2445 6.58552 11.1063C7.03707 12.0379 7.45162 12.1699 7.57323 12.1699C7.69484 12.1699 8.10939 12.0379 8.56094 11.1063ZM7.57323 13.3366C9.13475 13.3366 10.4006 10.7249 10.4006 7.50325C10.4006 4.28159 9.13475 1.66992 7.57323 1.66992C6.01171 1.66992 4.74585 4.28159 4.74585 7.50325C4.74585 10.7249 6.01171 13.3366 7.57323 13.3366Z" fill="#101010"></path>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M13.2001 8.08659C13.2185 7.89473 13.228 7.70013 13.228 7.50326C13.228 7.30638 13.2185 7.11178 13.2001 6.91992H1.94638C1.92791 7.11178 1.91846 7.30638 1.91846 7.50326C1.91846 7.70013 1.92791 7.89473 1.94638 8.08659H13.2001Z" fill="#101010"></path>
+</svg>
+<span class="text-xs">ENG</span>
+</div>
+<span class="o-arrow">
+<svg width="5" height="4" viewBox="0 0 5 4" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.77885 0.408976C4.56732 0.197442 4.22435 0.197442 4.01282 0.408976L2.5 1.92179L0.987183 0.408976C0.775649 0.197442 0.432684 0.197442 0.221151 0.408976C0.00961623 0.62051 0.00961621 0.963474 0.221151 1.17501L2.11698 3.07084C2.32852 3.28238 2.67148 3.28238 2.88302 3.07084L4.77885 1.17501C4.99038 0.963474 4.99038 0.62051 4.77885 0.408976Z" fill="#03070F"></path>
+</svg>
+</span>
+<div class="c-language-toggle__menu">
+<a class="o-link" href="#" data-locale="en_us">
+<span>English</span>
+</a>
+<a class="o-link" href="#" data-locale="es_es">
+<span>Español</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="c-header__border"></div>
+<div class="c-header__bottom-container px-5">
+<div class="c-header__bottom container mx-auto">
+<a href="#" class="c-header__bottom--logo">
+<svg width="101" height="55" viewBox="0 0 101 55" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M15.8809 6.47644V0.633789L36.3779 10.5511V49.7247L30.4367 46.8501V13.5192L15.8809 6.47644Z" fill="#FFC738"></path>
+<path d="M0.0454178 5.26993V44.4435L20.5425 54.3608V15.1873L0.0454178 5.26993Z" fill="#FFC738"></path>
+<path d="M53.5926 33.7378C53.5926 32.1357 52.6656 31.2344 50.7205 30.9507C52.3202 30.6003 53.0291 29.7825 53.0291 28.4474C53.0291 26.4948 51.7203 25.6436 48.6301 25.6436H43.6675V26.6116H44.7582C44.9581 26.6116 45.049 26.7117 45.049 27.0121V35.3399C45.049 35.6403 44.9581 35.7572 44.7582 35.7572H43.6675V36.7251H48.7573C52.0839 36.7251 53.5926 35.7739 53.5926 33.7378ZM46.7941 30.617V26.6116H48.5937C50.466 26.6116 51.2113 27.179 51.2113 28.631C51.2113 30.0495 50.3206 30.617 48.3574 30.617H46.7941ZM46.7941 31.5015H48.8845C50.8478 31.5015 51.7385 32.1357 51.7385 33.671C51.7385 35.1397 50.9023 35.7572 48.8118 35.7572H46.7941V31.5015Z" fill="#03070F"></path>
+<path d="M60.4433 36.9254C63.9516 36.9254 66.4238 34.6557 66.4238 31.2011C66.4238 27.7464 64.0971 25.4434 60.516 25.4434C57.0077 25.4434 54.4991 27.7464 54.4991 31.2011C54.4991 34.639 56.8259 36.9254 60.4433 36.9254ZM60.4615 35.8239C57.9347 35.8239 56.3351 34.3219 56.3351 31.4848V30.9174C56.3351 28.0802 57.9529 26.5448 60.4978 26.5448C63.0064 26.5448 64.6242 28.0802 64.6242 30.9174V31.4848C64.6242 34.3386 63.0064 35.8239 60.4615 35.8239Z" fill="#03070F"></path>
+<path d="M73.2779 36.9254C76.7863 36.9254 79.2585 34.6557 79.2585 31.2011C79.2585 27.7464 76.9317 25.4434 73.3506 25.4434C69.8423 25.4434 67.3337 27.7464 67.3337 31.2011C67.3337 34.639 69.6605 36.9254 73.2779 36.9254ZM73.2961 35.8239C70.7694 35.8239 69.1697 34.3219 69.1697 31.4848V30.9174C69.1697 28.0802 70.7875 26.5448 73.3324 26.5448C75.841 26.5448 77.4588 28.0802 77.4588 30.9174V31.4848C77.4588 34.3386 75.841 35.8239 73.2961 35.8239Z" fill="#03070F"></path>
+<path d="M80.0411 36.7251H84.5674V35.7572H83.4767C83.2768 35.7572 83.1859 35.6737 83.1859 35.3399V33.3706L85.3491 31.1677L88.2212 35.4401C88.3121 35.5903 88.2939 35.7572 88.0576 35.7572H86.876V36.7251H91.7295V35.7572H90.9115C90.5661 35.7572 90.4571 35.6403 90.2571 35.3566L86.6579 30.0161L89.7481 26.9621C90.0208 26.695 90.1662 26.5949 90.5116 26.6116H91.3659V25.6436H86.7851V26.6116H87.9849C88.2575 26.6116 88.3121 26.8619 88.1121 27.0455L83.1859 32.0188V27.0121C83.1859 26.6783 83.2768 26.6116 83.4767 26.6116H84.5674V25.6436H80.0411V26.6116H81.1318C81.3317 26.6116 81.4226 26.6783 81.4226 27.0121V35.3399C81.4226 35.6737 81.3317 35.7572 81.1318 35.7572H80.0411V36.7251Z" fill="#03070F"></path>
+<path d="M96.5144 36.9254C99.2775 36.9254 100.932 35.5569 100.932 33.5542C100.932 31.5015 99.1502 30.8506 96.9689 30.4C95.042 29.9995 94.0604 29.6156 94.0604 28.3973C94.0604 27.1957 95.0784 26.4948 96.7871 26.4948C97.6414 26.4948 98.514 26.645 99.132 26.8619V28.898H100.532V26.2277C99.4229 25.7271 98.1686 25.4434 96.7871 25.4434C94.0786 25.4434 92.3699 26.7284 92.3699 28.7812C92.3699 30.6837 93.8241 31.4514 96.06 31.902C98.0414 32.3192 99.2048 32.6697 99.2048 34.0048C99.2048 35.2064 98.1504 35.874 96.5871 35.874C95.5146 35.874 94.5149 35.7071 93.7514 35.4067V33.404H92.3335V35.9908C93.5151 36.5916 95.0056 36.9254 96.5144 36.9254Z" fill="#03070F"></path>
+<path d="M43.6675 10.9458V11.9039H44.801C44.9989 11.9039 45.0888 11.9699 45.0888 12.3003V20.5594C45.0888 20.8898 44.9989 20.9559 44.801 20.9559H43.6675V21.9139H47.6257V20.9559H46.4922C46.2943 20.9559 46.2043 20.8898 46.2043 20.5594V12.7628L53.689 21.947H54.8405V12.3003C54.8405 11.9699 54.9124 11.9039 55.1284 11.9039H56.2618V10.9458H52.3036V11.9039H53.4371C53.635 11.9039 53.707 11.9699 53.707 12.3003V19.271L46.942 10.9458H43.6675Z" fill="#03070F"></path>
+<path d="M56.8795 21.9139H66.3252V19.4032H65.1738L65.0298 20.5264C64.9579 20.9063 64.7779 20.9559 64.2202 20.9559H59.9741V16.8263H62.457C62.7988 16.8263 62.9068 16.9584 62.9068 17.2723V17.9991H63.9323V14.7285H62.9068V15.4718C62.9068 15.7857 62.7988 15.8848 62.457 15.8848H59.9741V11.9039H63.8603C64.4001 11.9039 64.598 11.9865 64.67 12.3333L64.8139 13.4566H65.9654V10.9458H56.8795V11.9039H57.959C58.1569 11.9039 58.2469 11.9699 58.2469 12.3003V20.5594C58.2469 20.8898 58.1569 20.9559 57.959 20.9559H56.8795V21.9139Z" fill="#03070F"></path>
+<path d="M71.5155 21.947H72.703L75.8156 13.4896L78.9282 21.947H80.1157L83.2643 12.3333C83.3542 11.9865 83.4981 11.9039 83.786 11.9039H84.7936V10.9458H80.6374V11.9039H81.8429C82.0768 11.9039 82.1667 11.9865 82.0768 12.3003L79.7918 19.4857L77.057 12.2177C76.9851 12.003 77.075 11.9039 77.2549 11.9039H78.5324V10.9458H73.7465V11.9039H74.9879C75.1859 11.9039 75.2398 11.9865 75.1679 12.2177L72.4871 19.4857L70.1481 12.3003C70.0402 11.9865 70.1301 11.9039 70.4 11.9039H71.4435V10.9458H66.9635V11.9039H67.9171C68.151 11.9039 68.277 12.003 68.4029 12.3333L71.5155 21.947Z" fill="#03070F"></path>
+<path d="M51.8673 47.9042V40.5404H50.6648V46.0605L46.2996 40.5404H45.061V47.9042H46.2636V42.2516L50.7009 47.9042H51.8673Z" fill="#03070F"></path>
+<path d="M59.0328 47.9042V46.9327H54.848V44.6363H58.9486V43.6648H54.848V41.5119H59.0328V40.5404H53.6454V47.9042H59.0328Z" fill="#03070F"></path>
+<path d="M63.7015 47.9042V41.5119H66.1786V40.5404H60.0097V41.5119H62.4989V47.9042H63.7015Z" fill="#03070F"></path>
+<path d="M74.8638 47.9042L77.1486 40.5404H75.8017L74.1423 46.4469L72.3986 40.5404H71.4246L69.6689 46.4469L68.0094 40.5404H66.6626L68.9594 47.9042H70.2461L71.9056 42.2185L73.5771 47.9042H74.8638Z" fill="#03070F"></path>
+<path d="M77.5941 44.2278C77.5941 46.4138 79.2415 48.0367 81.6345 48.0367C84.0276 48.0367 85.675 46.4138 85.675 44.2278C85.675 42.0419 84.0276 40.4189 81.6345 40.4189C79.2415 40.4189 77.5941 42.0419 77.5941 44.2278ZM84.4364 44.2278C84.4364 45.8397 83.3301 47.0541 81.6345 47.0541C79.9149 47.0541 78.8327 45.8397 78.8327 44.2278C78.8327 42.6049 79.9149 41.4015 81.6345 41.4015C83.3301 41.4015 84.4364 42.6049 84.4364 44.2278Z" fill="#03070F"></path>
+<path d="M93.1385 47.9042L91.0821 44.9565C92.1043 44.835 93.0783 44.1285 93.0783 42.8036C93.0783 41.4457 92.0321 40.5404 90.5049 40.5404H87.1258V47.9042H88.3284V45.0669H89.8315L91.7435 47.9042H93.1385ZM91.8397 42.8036C91.8397 43.5765 91.2144 44.0954 90.3486 44.0954H88.3284V41.5119H90.3486C91.2144 41.5119 91.8397 42.0308 91.8397 42.8036Z" fill="#03070F"></path>
+<path d="M100.873 47.9042L97.3012 44.0291L100.608 40.5404H99.117L95.7619 44.1947V40.5404H94.5594V47.9042H95.7619V45.4864L96.5195 44.7026L99.3815 47.9042H100.873Z" fill="#03070F"></path>
+</svg>
+</a>
+<div class="c-header__bottom--search">
+<div class="c-search c-search--eng-desktop">
+<div class="c-search__autocomplete" style="z-index:9999;"><div class="aa-Autocomplete"><div class="aa-Form"><div class="aa-InputWrapperPrefix"><label class="aa-Label" for="autocomplete-0-input"><button class="aa-SubmitButton" type="submit" title="Submit"><svg class="aa-SubmitIcon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M16.041 15.856c-0.034 0.026-0.067 0.055-0.099 0.087s-0.060 0.064-0.087 0.099c-1.258 1.213-2.969 1.958-4.855 1.958-1.933 0-3.682-0.782-4.95-2.050s-2.050-3.017-2.050-4.95 0.782-3.682 2.050-4.95 3.017-2.050 4.95-2.050 3.682 0.782 4.95 2.050 2.050 3.017 2.050 4.95c0 1.886-0.745 3.597-1.959 4.856zM21.707 20.293l-3.675-3.675c1.231-1.54 1.968-3.493 1.968-5.618 0-2.485-1.008-4.736-2.636-6.364s-3.879-2.636-6.364-2.636-4.736 1.008-6.364 2.636-2.636 3.879-2.636 6.364 1.008 4.736 2.636 6.364 3.879 2.636 6.364 2.636c2.125 0 4.078-0.737 5.618-1.968l3.675 3.675c0.391 0.391 1.024 0.391 1.414 0s0.391-1.024 0-1.414z"></path></svg></button></label><div class="aa-LoadingIndicator" hidden=""><svg class="aa-LoadingIcon" viewBox="0 0 100 100" width="20" height="20"><circle cx="50" cy="50" fill="none" r="35" stroke="currentColor" stroke-dasharray="164.93361431346415 56.97787143782138" stroke-width="6">
+<animateTransform attributeName="transform" type="rotate" repeatCount="indefinite" dur="1s" values="0 50 50;90 50 50;180 50 50;360 50 50" keyTimes="0;0.40;0.65;1"></animateTransform>
+</circle></svg></div></div><div class="aa-InputWrapper"><input class="aa-Input" autocomplete="off" autocorrect="off" autocapitalize="off" enterkeyhint="search" spellcheck="false" placeholder="Search for episodes" maxlength="512" type="search"></div><div class="aa-InputWrapperSuffix"><button class="aa-ClearButton" type="reset" title="Clear" hidden=""><svg class="aa-ClearIcon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M5.293 6.707l5.293 5.293-5.293 5.293c-0.391 0.391-0.391 1.024 0 1.414s1.024 0.391 1.414 0l5.293-5.293 5.293 5.293c0.391 0.391 1.024 0.391 1.414 0s0.391-1.024 0-1.414l-5.293-5.293 5.293-5.293c0.391-0.391 0.391-1.024 0-1.414s-1.024-0.391-1.414 0l-5.293 5.293-5.293-5.293c-0.391-0.391-1.024-0.391-1.414 0s-0.391 1.024 0 1.414z"></path></svg></button></div></div></div></div>
+</div>
+</div>
+<div class="c-header__bottom--nav">
+<div class="c-language-toggle js-toggle">
+<div class="flex items-center gap-1">
+<svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M7.57322 12.1699C10.0716 12.1699 12.097 10.0806 12.097 7.50325C12.097 4.92593 10.0716 2.83659 7.57322 2.83659C5.07479 2.83659 3.04941 4.92593 3.04941 7.50325C3.04941 10.0806 5.07479 12.1699 7.57322 12.1699ZM7.57322 13.3366C10.6963 13.3366 13.228 10.7249 13.228 7.50325C13.228 4.28159 10.6963 1.66992 7.57322 1.66992C4.45018 1.66992 1.91846 4.28159 1.91846 7.50325C1.91846 10.7249 4.45018 13.3366 7.57322 13.3366Z" fill="#101010"></path>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M8.56094 11.1063C8.97866 10.2445 9.26966 8.97224 9.26966 7.50325C9.26966 6.03427 8.97866 4.76204 8.56094 3.90021C8.10939 2.96861 7.69484 2.83659 7.57323 2.83659C7.45162 2.83659 7.03707 2.96861 6.58552 3.90021C6.16781 4.76204 5.8768 6.03427 5.8768 7.50325C5.8768 8.97224 6.16781 10.2445 6.58552 11.1063C7.03707 12.0379 7.45162 12.1699 7.57323 12.1699C7.69484 12.1699 8.10939 12.0379 8.56094 11.1063ZM7.57323 13.3366C9.13475 13.3366 10.4006 10.7249 10.4006 7.50325C10.4006 4.28159 9.13475 1.66992 7.57323 1.66992C6.01171 1.66992 4.74585 4.28159 4.74585 7.50325C4.74585 10.7249 6.01171 13.3366 7.57323 13.3366Z" fill="#101010"></path>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M13.2001 8.08659C13.2185 7.89473 13.228 7.70013 13.228 7.50326C13.228 7.30638 13.2185 7.11178 13.2001 6.91992H1.94638C1.92791 7.11178 1.91846 7.30638 1.91846 7.50326C1.91846 7.70013 1.92791 7.89473 1.94638 8.08659H13.2001Z" fill="#101010"></path>
+</svg>
+<span class="text-xs">ENG</span>
+</div>
+<span class="o-arrow">
+<svg width="5" height="4" viewBox="0 0 5 4" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.77885 0.408976C4.56732 0.197442 4.22435 0.197442 4.01282 0.408976L2.5 1.92179L0.987183 0.408976C0.775649 0.197442 0.432684 0.197442 0.221151 0.408976C0.00961623 0.62051 0.00961621 0.963474 0.221151 1.17501L2.11698 3.07084C2.32852 3.28238 2.67148 3.28238 2.88302 3.07084L4.77885 1.17501C4.99038 0.963474 4.99038 0.62051 4.77885 0.408976Z" fill="#03070F"></path>
+</svg>
+</span>
+<div class="c-language-toggle__menu">
+<a class="o-link" href="#" data-locale="en_us">
+<span>English</span>
+</a>
+<a class="o-link" href="#" data-locale="es_es">
+<span>Español</span>
+</a>
+</div>
+</div>
+<div class="c-nav">
+<div class="lines js-toggle">
+<span class="line"></span>
+<span class="line"></span>
+</div>
+<div class="c-nav-mobile-menu">
+<div class="c-nav-mobile-menu__search">
+<div class="c-search c-search--mobile" id="search2">
+<svg viewBox="0 0 20 20" fill="currentColor" class="cursor-pointer w-5 h-5">
+<path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8zM2 8a6 6 0 1110.89 3.476l4.817 4.817a1 1 0 01-1.414 1.414l-4.816-4.816A6 6 0 012 8z" clip-rule="evenodd"></path>
+</svg>
+<input type="search" class="" placeholder="Search" name="q">
+</div>
+</div>
+<ul class="c-nav-mobile-menu__menu space-y-5">
+<li><a class="uppercase" href="#">New Episodes</a></li>
+<li><a class="uppercase" href="#">Discover</a></li>
+<li><a class="uppercase" href="#">Partners</a></li>
+<li><a class="uppercase" href="#">Discounts</a></li>
+<li><a class="uppercase nbn-login" href="#"><span>Login</span></a></li>
+</ul>
+<ul class="c-nav-mobile-menu__top-nav space-y-4">
+<li>
+<a class="text-base" href="#">
+Pitch a Book!
+</a>
+</li>
+<li>
+<a class="text-base" href="#">
+Hosts
+</a>
+</li>
+<li>
+<a class="text-base" href="#">
+Subscribe
+</a>
+</li>
+<li>
+<a class="text-base" href="#">
+Newsletter
+</a>
+</li>
+<li>
+<a class="text-base" href="#">
+YouTube
+</a>
+</li>
+<li>
+<a class="text-base" href="#">
+Store
+</a>
+</li>
+<li>
+<a class="text-base" href="#">
+Archive
+</a>
+</li>
+</ul>
+<div class="c-nav-mobile-menu__social">
+<div class="c-social-links">
+<a class="o-link c-social-links__item" href="#">
+<span class="o-icon o-icon--md">
+<svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.7662 3.28904C1.36575 3.37576 0.2626 4.47014 0.153553 5.86902C0.0723865 6.91025 0 8.11592 0 9.10449C0 10.0931 0.0723865 11.2988 0.153553 12.34C0.2626 13.7388 1.36575 14.8332 2.7662 14.9199C4.26406 15.0127 6.40255 15.1045 9 15.1045C11.5975 15.1045 13.736 15.0127 15.2338 14.9199C16.6343 14.8332 17.7374 13.7388 17.8465 12.34C17.9276 11.2988 18 10.0931 18 9.10449C18 8.11592 17.9276 6.91025 17.8465 5.86902C17.7374 4.47014 16.6343 3.37576 15.2338 3.28904C13.736 3.19628 11.5975 3.10449 9 3.10449C6.40255 3.10449 4.26406 3.19628 2.7662 3.28904ZM11.064 8.48034L8.66603 6.88174C8.16765 6.54946 7.5 6.90676 7.5 7.50578V10.703C7.5 11.302 8.16765 11.6593 8.66603 11.327L11.064 9.72842C11.5093 9.43157 11.5093 8.77719 11.064 8.48034Z" fill="#101010"></path>
+</svg>
+</span>
+</a>
+<a class="o-link c-social-links__item" href="#">
+<span class="o-icon o-icon--md">
+<svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.829542 0.767578L5.22939 7.11352L0.801758 12.273H1.79824L5.67462 7.7558L8.80664 12.273H12.1977L7.5503 5.57015L11.6715 0.767578H10.675L7.10507 4.92786L4.22061 0.767578H0.829542ZM2.29494 1.55935H3.85281L10.7321 11.4811H9.17421L2.29494 1.55935Z" fill="#101010"></path>
+</svg>
+</span>
+</a>
+<a class="o-link c-social-links__item" href="#">
+<span class="o-icon o-icon--md">
+<svg width="16" height="16" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#ffffff"><path d="M17,3H7C4.791,3,3,4.791,3,7v10c0,2.209,1.791,4,4,4h5.621v-6.961h-2.343v-2.725h2.343V9.309 c0-2.324,1.421-3.591,3.495-3.591c0.699-0.002,1.397,0.034,2.092,0.105v2.43h-1.428c-1.13,0-1.35,0.534-1.35,1.322v1.735h2.7 l-0.351,2.725h-2.365V21H17c2.209,0,4-1.791,4-4V7C21,4.791,19.209,3,17,3z" fill="#ffffff"></path></svg>
+</span>
+</a>
+<a class="o-link c-social-links__item c-social-links__item--with-text" href="#">
+<span class="o-icon o-icon--md">
+<svg width="15" height="11" viewBox="0 0 15 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="2.06055" height="10.959" fill="#1F2432"></rect>
+<circle cx="7.45044" cy="4.1355" r="4.1355" fill="#1F2432"></circle>
+</svg>
+<span>Support Us on Patreon</span>
+</span>
+</a>
+</div>
+</div>
+</div>	<a class="o-link c-nav__item" href="#">
+<span>New Episodes</span>
+</a>
+<a class="o-link c-nav__item c-nav__item--mega-nav c-nav__item--discover" href="#">
+<span>Discover</span>
+<div class="c-nav__item-arrow">
+<svg xmlns="http://www.w3.org/2000/svg" width="5" height="4" viewBox="0 0 5 4" fill="none">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.77885 0.304484C4.56732 0.0929499 4.22435 0.0929498 4.01282 0.304484L2.5 1.8173L0.987183 0.304484C0.775649 0.0929497 0.432685 0.0929497 0.221151 0.304484C0.00961601 0.516017 0.009616 0.858982 0.22115 1.07052L2.11698 2.96635C2.32852 3.17788 2.67148 3.17788 2.88302 2.96635L4.77885 1.07052C4.99038 0.858982 4.99038 0.516018 4.77885 0.304484Z" fill="#03070F"></path>
+</svg>
+</div>
+</a>
+<a class="o-link c-nav__item c-nav__item--mega-nav c-nav__item--partners" href="#">
+<span>Partners</span>
+<div class="c-nav__item-arrow">
+<svg xmlns="http://www.w3.org/2000/svg" width="5" height="4" viewBox="0 0 5 4" fill="none">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.77885 0.304484C4.56732 0.0929499 4.22435 0.0929498 4.01282 0.304484L2.5 1.8173L0.987183 0.304484C0.775649 0.0929497 0.432685 0.0929497 0.221151 0.304484C0.00961601 0.516017 0.009616 0.858982 0.22115 1.07052L2.11698 2.96635C2.32852 3.17788 2.67148 3.17788 2.88302 2.96635L4.77885 1.07052C4.99038 0.858982 4.99038 0.516018 4.77885 0.304484Z" fill="#03070F"></path>
+</svg>
+</div>
+</a>
+<a class="o-link c-nav__item" href="#">
+<span>Discounts</span>
+</a>
+<a class="o-link c-nav__item o-button o-button--outline nbn-login" href="#">
+<span>Login</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="c-site-wrapper px-5">
+<div class="container mx-auto">
+<div class="c-site-section c-breadcrumb">
+<ul>
+<li><a class="underline" href="#">Archive</a></li>
+<li><a class="underline" href="#">Science &amp; Technology</a></li>
+<li><a class="underline" href="#">Physics and Chemistry</a></li>
+<li>The Great Atom Debate</li>
+</ul>
+</div>
+<div class="c-episode-post">
+<section class="c-site-section c-site-section--less-padding c-episode-post__top grid grid-cols-2 gap-8">
+<div class="col-span-2 lg:col-span-1">
+<div class="flex flex-wrap md:flex-no-wrap gap-8">
+<div class="c-episode-post__image">
+<img src="./assets/cover.jpg" alt="The Great Atom Debate: Ernst Mach, Ludwig Boltzmann, and the Battle for the Essence of Reality with Paul Halpern (Basic Books, 2026)" loading="lazy">
+</div>
+<div class="c-episode-post__info space-y-3">
+<h4 class="c-episode-post__date text-base">Dec 1, 2026</h4>
+<div class="space-y-2">
+<h1 class="text-4xl font-head font-medium mt-4">The Great Atom Debate</h1>
+<h4 class="c-episode-post__subtitle text-xl font-normal mt-1">Ernst Mach, Ludwig Boltzmann, and the Battle for the Essence of Reality</h4>
+</div>
+<div class="c-episode-post__podcast-authors">
+<div class="text-base font-normal leading-5">Paul Halpern</div>
+<div class="text-base font-normal text-gray-700 leading-5">Hosted by
+<a href="#" class="underline">Gregory McNiff</a>
+</div>
+</div>
+<div class="c-episode-post__interactive-buttons">
+<div class="c-episode-share-toggle">
+<div class="c-share-toggle js-toggle">
+<div class="flex items-center gap-2">
+<svg xmlns="http://www.w3.org/2000/svg" width="21" height="16" viewBox="0 0 21 16" fill="none">
+<path d="M20.4492 7.14288V7.14261C20.4492 7.1252 20.4456 7.10797 20.4385 7.09204C20.4315 7.07616 20.4213 7.06192 20.4084 7.05022L20.4492 7.14288ZM20.4492 7.14288C20.4492 7.1603 20.4456 7.17752 20.4385 7.19345M20.4492 7.14288L20.4385 7.19345M12.8242 13.3927C12.8242 13.5139 12.8593 13.6324 12.9254 13.7339C12.9915 13.8354 13.0856 13.9155 13.1964 13.9645C13.3071 14.0135 13.4298 14.0292 13.5493 14.0098L12.8242 13.3927ZM12.8242 13.3927V10.7677V10.2677H12.3242M12.8242 13.3927L12.3242 10.2677M12.3242 10.2677H11.5742C9.73146 10.2721 7.91476 10.7033 6.26655 11.5274C4.61833 12.3515 3.18339 13.5462 2.07422 15.0177C2.016 15.0954 1.94051 15.1584 1.85373 15.2018C1.76694 15.2452 1.67125 15.2677 1.57422 15.2677C1.50698 15.2678 1.44018 15.2569 1.37647 15.2354L12.3242 10.2677ZM20.4385 7.19345C20.4315 7.20933 20.4213 7.22358 20.4084 7.23528L20.4385 7.19345ZM13.5334 0.800215L20.4083 7.05011V7.23538L13.5334 13.4853L13.5333 13.4854C13.5154 13.5017 13.4931 13.5124 13.4692 13.5163C13.4453 13.5202 13.4208 13.517 13.3987 13.5072C13.3765 13.4974 13.3577 13.4814 13.3445 13.4611C13.3312 13.4408 13.3242 13.4171 13.3242 13.3929V13.3927V10.2677V9.76775H12.8242L11.5742 9.76775L11.573 9.76775C9.65305 9.77233 7.76022 10.2215 6.04294 11.0802C4.32565 11.9388 2.83058 13.1836 1.67493 14.7168L1.67422 14.7177C1.66258 14.7333 1.64748 14.7459 1.63012 14.7545C1.61276 14.7632 1.59362 14.7677 1.57422 14.7677H1.57371C1.56102 14.7678 1.54842 14.7657 1.5364 14.7616L1.53426 14.7609C1.50949 14.7527 1.48795 14.7369 1.47268 14.7157C1.45742 14.6945 1.44921 14.6691 1.44922 14.643L0.949219 14.6427L1.44922 14.6433C1.45221 11.9588 2.51997 9.38502 4.41823 7.48676C6.3164 5.5886 8.88996 4.52085 11.5744 4.51775C11.5745 4.51775 11.5746 4.51775 11.5748 4.51775L12.8242 4.51775H13.3242V4.01775V0.892745V0.892611C13.3242 0.86839 13.3312 0.844687 13.3445 0.824385C13.3577 0.804086 13.3765 0.788062 13.3987 0.778263C13.4208 0.768464 13.4453 0.765313 13.4692 0.769192C13.4931 0.77307 13.5154 0.783813 13.5333 0.800111L13.5334 0.800215Z" stroke="#333333"></path>
+</svg>
+<span class="text-base">Share</span>
+</div>
+<div class="c-share-toggle__menu space-y-2">
+<a class="o-link o-copy-link c-share-toggle__link c-share-toggle__link--copy" href="#">
+<svg xmlns="http://www.w3.org/2000/svg" width="23" height="22" viewBox="0 0 23 22" fill="none">
+<path d="M8.0598 16.6153C7.56264 16.6155 7.0766 16.4682 6.66318 16.192C6.24975 15.9159 5.92752 15.5234 5.73724 15.0641C5.54696 14.6048 5.4972 14.0993 5.59423 13.6118C5.69127 13.1242 5.93076 12.6763 6.28238 12.3249L8.22775 10.3813C8.46121 10.1476 8.73845 9.96218 9.04362 9.83567C9.34879 9.70916 9.6759 9.64404 10.0063 9.64404C10.3366 9.64404 10.6637 9.70916 10.9689 9.83567C11.2741 9.96218 11.5513 10.1476 11.7848 10.3813C11.8516 10.4505 11.8885 10.5431 11.8877 10.6393C11.8869 10.7354 11.8483 10.8274 11.7803 10.8954C11.7123 10.9634 11.6203 11.0019 11.5242 11.0028C11.428 11.0036 11.3354 10.9666 11.2662 10.8998C10.9323 10.5659 10.4794 10.3784 10.0072 10.3784C9.53494 10.3784 9.08204 10.5659 8.7481 10.8998L6.80457 12.8434C6.63621 13.008 6.50218 13.2045 6.41026 13.4213C6.31833 13.6381 6.27032 13.871 6.26902 14.1065C6.26772 14.342 6.31314 14.5755 6.40266 14.7933C6.49218 15.0111 6.62402 15.209 6.79055 15.3755C6.95708 15.5421 7.15498 15.6739 7.37281 15.7634C7.59064 15.853 7.82406 15.8984 8.05956 15.8971C8.29506 15.8958 8.52797 15.8478 8.74479 15.7558C8.96161 15.6639 9.15805 15.5299 9.32272 15.3615L11.2681 13.418C11.3372 13.3512 11.4299 13.3142 11.526 13.3151C11.6222 13.3159 11.7141 13.3545 11.7821 13.4225C11.8501 13.4905 11.8887 13.5824 11.8895 13.6786C11.8904 13.7747 11.8534 13.8674 11.7866 13.9365L9.84307 15.8819C9.60901 16.1158 9.3309 16.3011 9.02482 16.427C8.71874 16.5529 8.39075 16.6169 8.0598 16.6153Z" fill="#333333" stroke="#333333"></path>
+<path d="M12.0954 12.5759C11.7657 12.5767 11.4391 12.5122 11.1345 12.386C10.8299 12.2598 10.5534 12.0744 10.3209 11.8406C10.2541 11.7715 10.2172 11.6788 10.218 11.5827C10.2188 11.4865 10.2574 11.3946 10.3254 11.3266C10.3934 11.2586 10.4854 11.22 10.5815 11.2192C10.6777 11.2183 10.7703 11.2553 10.8394 11.3221C11.0044 11.4871 11.2002 11.6179 11.4158 11.7072C11.6313 11.7965 11.8623 11.8425 12.0956 11.8425C12.3289 11.8425 12.5599 11.7965 12.7754 11.7072C12.991 11.6179 13.1868 11.4871 13.3517 11.3221L15.2934 9.38078C15.6266 9.04758 15.8138 8.59567 15.8138 8.12445C15.8138 7.65324 15.6266 7.20132 15.2934 6.86813C14.9602 6.53493 14.5083 6.34774 14.0371 6.34774C13.5659 6.34774 13.114 6.53493 12.7808 6.86813L10.8394 8.81165C10.7704 8.88041 10.677 8.91895 10.5795 8.91877C10.4821 8.9186 10.3888 8.87974 10.32 8.81074C10.2513 8.74173 10.2127 8.64824 10.2129 8.55083C10.2131 8.45342 10.2519 8.36006 10.3209 8.2913L12.2623 6.34961C12.4947 6.11355 12.7715 5.92584 13.0768 5.79729C13.3821 5.66874 13.7099 5.60189 14.0411 5.6006C14.3724 5.59932 14.7006 5.66362 15.0069 5.78979C15.3132 5.91597 15.5915 6.10153 15.8258 6.33577C16.06 6.57002 16.2456 6.84831 16.3718 7.15461C16.4979 7.4609 16.5622 7.78915 16.5609 8.12042C16.5597 8.45168 16.4928 8.77942 16.3643 9.08473C16.2357 9.39004 16.048 9.66688 15.8119 9.8993L13.8684 11.8406C13.6361 12.0742 13.3598 12.2595 13.0555 12.3857C12.7512 12.5119 12.4249 12.5765 12.0954 12.5759Z" fill="#333333" stroke="#333333"></path>
+</svg>
+<span>Copy Link</span>
+</a>
+<a class="o-link c-share-toggle__link c-share-toggle__link--email" href="#">
+<svg xmlns="http://www.w3.org/2000/svg" width="23" height="22" viewBox="0 0 23 22" fill="none">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M6.71387 6.23926C5.8164 6.23926 5.08887 6.9668 5.08887 7.86426V14.3643C5.08887 15.2617 5.8164 15.9893 6.71387 15.9893H15.3805C16.278 15.9893 17.0055 15.2617 17.0055 14.3643V7.86426C17.0055 6.9668 16.278 6.23926 15.3805 6.23926H6.71387ZM7.14398 7.53149C6.91416 7.33997 6.57261 7.37102 6.38109 7.60084C6.18958 7.83066 6.22063 8.17221 6.45045 8.36372L10.0069 11.4941C10.6095 11.9963 11.4849 11.9963 12.0875 11.4941L15.644 8.36372C15.8738 8.17221 15.9048 7.83066 15.7133 7.60084C15.5218 7.37102 15.1803 7.33997 14.9504 7.53149L11.394 10.6619C11.1931 10.8293 10.9013 10.8293 10.7004 10.6619L7.14398 7.53149Z" fill="#333333"></path>
+</svg>
+<span>Email</span>
+</a>
+<hr>
+<a class="o-link c-share-toggle__link c-share-toggle__link--facebook" href="#">
+<svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 21 21" fill="none">
+<path d="M10.2063 20.4198C10.2063 20.7003 10.434 20.9291 10.7142 20.9152C16.0891 20.6506 20.3657 16.2089 20.3657 10.7683C20.3657 5.15741 15.8171 0.608887 10.2063 0.608887C4.5954 0.608887 0.046875 5.15741 0.046875 10.7683C0.046875 15.4671 3.23682 19.4209 7.56925 20.5821C7.87945 20.6653 8.17441 20.4242 8.17441 20.1031V12.8002H7.15847C6.59738 12.8002 6.14253 12.3454 6.14253 11.7843C6.14253 11.2231 6.59739 10.7683 7.15847 10.7683H8.17441V8.73643C8.17441 7.05316 9.53893 5.6886 11.2222 5.6886H12.2382C12.7993 5.6886 13.2541 6.14346 13.2541 6.70454C13.2541 7.26564 12.7993 7.72048 12.2382 7.72048H11.2222C10.6611 7.72048 10.2063 8.17534 10.2063 8.73643V10.7683H12.2382C12.7993 10.7683 13.2541 11.2231 13.2541 11.7843C13.2541 12.3454 12.7993 12.8002 12.2382 12.8002H10.2063V20.4198Z" fill="#39579A"></path>
+</svg>
+<span>Facebook</span>
+</a>
+<a class="o-link c-share-toggle__link c-share-toggle__link--twitter" href="#">
+<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 13 13" fill="none">
+<path d="M0.829542 0.767578L5.22939 7.11352L0.801758 12.273H1.79824L5.67462 7.7558L8.80664 12.273H12.1977L7.5503 5.57015L11.6715 0.767578H10.675L7.10507 4.92786L4.22061 0.767578H0.829542ZM2.29494 1.55935H3.85281L10.7321 11.4811H9.17421L2.29494 1.55935Z" fill="#101010"></path>
+</svg>
+<span>Twitter</span>
+</a>
+</div>
+</div>              </div>
+</div>
+<div class="c-episode-post__buttons pt-3 flex flex-wrap gap-4">
+<a class="o-button" href="#">Buy Book</a>
+</div>
+</div>
+</div>
+</div>
+<div class="col-span-2 lg:col-span-1">
+<iframe title="Episode player" loading="lazy" height="200px" width="100%" frameborder="no" scrolling="no" seamless="" src="https://player.simplecast.com/954b1d48-13c9-4907-9a2b-041f2315a986?dark=false"></iframe>
+</div>
+</section>
+<section class="c-site-section c-episode-post__middle grid lg:grid-cols-3 gap-x-0 gap-y-12 lg:gap-x-24 lg:gap-y-0">
+<div class="lg:col-span-2 space-y-8 md:space-y-16">
+<div class="space-y-5">
+<h3 class="text-2xl font-head font-medium">Summary</h3>
+<div class="o-rte-content leading-6 text-base space-y-5">
+<p>The little-known story of how two of history's greatest physicists waged a war over the existence of the atom and the nature of reality itself Nearly 2,500 years ago, the Greek philosopher Democritus argued presciently, but without evidence, that all matter is made of tiny indivisible entities called atoms. Other sages, similarly lacking proof, suggested that nature is continuous. By the later nineteenth century, though science progressed, the question of nature's basic ingredients remained elusive. Two extraordinarily brilliant, incredibly stubborn Austrian physicists of that era-Ernst Mach and Ludwig Boltzmann-fought to determine whether flowing energy or discrete matter was the chief component of the universe. Mach treated atoms as useful fictions. Boltzmann, however, insisted atoms were a physical necessity. The titanic struggle rattled Boltzmann's nerves, and he eventually descended into madness and suicide. Extraordinary experiments soon thereafter vindicated his lonely plea for atoms. Despite their differences, both thinkers influenced the young Albert Einstein, paving the way for relativity and quantum theory. Mach is best known today for his groundbreaking work on supersonic speed and shock waves. By connecting the clash of Boltzmann and Mach to today's debates over what is fundamental, <a href="#"><i>The Great Atom Debate: Ernst Mach, Ludwig Boltzmann, and the Battle for the Essence of Reality</i></a> (Basic Books, 2026) does more than help us understand physics' past. It helps us make sense of the unseen entities that loom over physics' future.</p>
+</div>
+</div>
+<section>
+<div class="space-y-8">
+<h3 class="text-2xl font-head font-medium">Related Topics</h3>
+<div class="grid gap-6 md:grid-cols-3">
+<div class="c-card-featured-col">
+<a href="#" class="c-card-plain c-card-plain--stretched">
+<div class="c-card-plain__content">
+<div class=" text-base md:text-xl">Biography &amp; Memoir</div>
+</div>
+</a>
+</div>
+<div class="c-card-featured-col">
+<a href="#" class="c-card-plain c-card-plain--stretched">
+<div class="c-card-plain__content">
+<div class=" text-base md:text-xl">Intellectual History</div>
+</div>
+</a>
+</div>
+<div class="c-card-featured-col">
+<a href="#" class="c-card-plain c-card-plain--stretched">
+<div class="c-card-plain__content">
+<div class=" text-base md:text-xl">History of Science</div>
+</div>
+</a>
+</div>
+<div class="c-card-featured-col">
+<a href="#" class="c-card-plain c-card-plain--stretched">
+<div class="c-card-plain__content">
+<div class=" text-base md:text-xl">Science</div>
+</div>
+</a>
+</div>
+<div class="c-card-featured-col">
+<a href="#" class="c-card-plain c-card-plain--stretched">
+<div class="c-card-plain__content">
+<div class=" text-base md:text-xl">NBN Book of the Day</div>
+</div>
+</a>
+</div>
+</div>
+</div>
+</section>
+<div class="c-episode-post__comments space-y-5" id="comments">
+<h3 class="text-2xl font-head font-medium">Comments</h3>
+<div id="fastcomments-widget"></div>
+</div>
+</div>
+<div class="lg:col-span-1">
+<div class="c-episode-post__host-content space-y-5">
+<h3 class="text-2xl font-head font-medium">Your Host</h3>
+<h4 class="text-xl font-bold">Gregory McNiff</h4>
+<div class="o-rte-content leading-6 text-base space-y-5"><p>Greg is the Executive Director and Founder of the World War II Discussion Forum (<a href="#">wwiidf.org</a>). He also has a strong interest in literature, culture, religion, science and philosophy (translation: he's an eclectic reader who is constantly missing deadlines for book reviews).</p></div>
+<a href="#" class="block uppercase underline">View Profile</a>
+</div>
+</div>
+</section>
+<section class="c-site-section c-episode-host__other-hosted-episodes">
+<section class="c-carousel glide c-carousel--tall glide--ltr glide--slider glide--swipeable">
+<div class="c-carousel__controls">
+<div class="c-carousel__title">
+<h2 class="o-heading o-heading--lg text-xl md:text-4xl">
+Also Hosted By Gregory McNiff
+</h2>
+</div>
+<div class="c-glide-arrows">
+<a role="button" class="o-button  c-glide-arrows__button c-glide-arrows__button--prev o-button--icon o-icon--md" href="#">
+<span class="o-icon">
+<svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.125 9.91016H16.875" stroke="#101010" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M11.8125 4.84766L16.875 9.91016L11.8125 14.9727" stroke="#101010" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</span>
+</a>
+<a role="button" class="o-button  c-glide-arrows__button c-glide-arrows__button--next o-button--icon o-icon--md" href="#">
+<span class="o-icon">
+<svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.125 9.91016H16.875" stroke="#101010" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M11.8125 4.84766L16.875 9.91016L11.8125 14.9727" stroke="#101010" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</span>
+</a>
+</div>
+</div>
+<div class="c-carousel__content">
+<div class="c-carousel__track glide__track">
+<div class="c-carousel__slides glide__slides">
+<div class="c-carousel__slide glide__slide glide__slide--active">
+<div class="c-card c-card-book ">
+<a href="#">
+<img class="o-image" loading="lazy" src="./assets/book-1.jpg" alt="">
+</a>
+<a href="#">
+<span>Ignorance</span>
+</a>
+</div>
+</div>
+<div class="c-carousel__slide glide__slide">
+<div class="c-card c-card-book ">
+<a href="#">
+<img class="o-image" loading="lazy" src="./assets/book-2.jpg" alt="">
+</a>
+<a href="#">
+<span>The Shortest History of Reality</span>
+</a>
+</div>
+</div>
+<div class="c-carousel__slide glide__slide">
+<div class="c-card c-card-book ">
+<a href="#">
+<img class="o-image" loading="lazy" src="./assets/book-3.jpg" alt="">
+</a>
+<a href="#">
+<span>How to Design a Universe</span>
+</a>
+</div>
+</div>
+<div class="c-carousel__slide glide__slide">
+<div class="c-card c-card-book ">
+<a href="#">
+<img class="o-image" loading="lazy" src="./assets/book-4.jpg" alt="">
+</a>
+<a href="#">
+<span>Embryo</span>
+</a>
+</div>
+</div>
+<div class="c-carousel__slide glide__slide">
+<div class="c-card c-card-book ">
+<a href="#">
+<img class="o-image" loading="lazy" src="./assets/book-5.jpg" alt="">
+</a>
+<a href="#">
+<span>Life's Chemical Secret</span>
+</a>
+</div>
+</div>
+<div class="c-carousel__slide glide__slide">
+<div class="c-card c-card-book ">
+<a href="#">
+<img class="o-image" loading="lazy" src="./assets/book-6.jpg" alt="">
+</a>
+<a href="#">
+<span>Life in Sync</span>
+</a>
+</div>
+</div>
+<div class="c-carousel__slide glide__slide">
+<div class="c-card c-card-book ">
+<a href="#">
+<img class="o-image" loading="lazy" src="./assets/book-7.jpg" alt="">
+</a>
+<a href="#">
+<span>The Age of Alchemy</span>
+</a>
+</div>
+</div>
+<div class="c-carousel__slide glide__slide">
+<div class="c-card c-card-book ">
+<a href="#">
+<img class="o-image" loading="lazy" src="./assets/book-8.jpg" alt="">
+</a>
+<a href="#">
+<span>NYC Open Data Student Gallery</span>
+</a>
+</div>
+</div>
+<div class="c-carousel__slide glide__slide">
+<div class="c-card c-card-book ">
+<a href="#">
+<img class="o-image" loading="lazy" src="./assets/book-9.jpg" alt="">
+</a>
+<a href="#">
+<span>Chain Reaction</span>
+</a>
+</div>
+</div>
+<div class="c-carousel__slide glide__slide">
+<div class="c-card c-card-book ">
+<a href="#">
+<img class="o-image" loading="lazy" src="./assets/book-10.jpg" alt="">
+</a>
+<a href="#">
+<span>The Master Algorithm</span>
+</a>
+</div>
+</div>
+<div class="c-carousel__slide glide__slide">
+<div class="c-card c-card-book ">
+<a href="#">
+<img class="o-image" loading="lazy" src="./assets/book-11.jpg" alt="">
+</a>
+<a href="#">
+<span>Music Between Your Ears</span>
+</a>
+</div>
+</div>
+<div class="c-carousel__slide glide__slide">
+<div class="c-card c-card-book ">
+<a href="#">
+<img class="o-image" loading="lazy" src="./assets/book-12.jpg" alt="">
+</a>
+<a href="#">
+<span>Huge Numbers</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section class="c-site-section c-episode-host__other-hosted-episodes">
+<section class="c-carousel glide c-carousel--tall glide--ltr glide--slider glide--swipeable">
+<div class="c-carousel__controls">
+<div class="c-carousel__title">
+<h2 class="o-heading o-heading--lg text-xl md:text-4xl">
+Other episodes in this series
+</h2>
+</div>
+<div class="c-glide-arrows">
+<a role="button" class="o-button  c-glide-arrows__button c-glide-arrows__button--prev o-button--icon o-icon--md" href="#">
+<span class="o-icon">
+<svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.125 9.91016H16.875" stroke="#101010" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M11.8125 4.84766L16.875 9.91016L11.8125 14.9727" stroke="#101010" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</span>
+</a>
+<a role="button" class="o-button  c-glide-arrows__button c-glide-arrows__button--next o-button--icon o-icon--md" href="#">
+<span class="o-icon">
+<svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.125 9.91016H16.875" stroke="#101010" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M11.8125 4.84766L16.875 9.91016L11.8125 14.9727" stroke="#101010" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</span>
+</a>
+</div>
+</div>
+<div class="c-carousel__content">
+<div class="c-carousel__track glide__track">
+<div class="c-carousel__slides glide__slides">
+<div class="c-carousel__slide glide__slide glide__slide--active">
+<div class="c-card c-card-book ">
+<a href="#">
+<img class="o-image" loading="lazy" src="./assets/book-2.jpg" alt="">
+</a>
+<a href="#">
+<span>The Shortest History of Reality</span>
+</a>
+</div>
+</div>
+<div class="c-carousel__slide glide__slide">
+<div class="c-card c-card-book ">
+<a href="#">
+<img class="o-image" loading="lazy" src="./assets/book-13.jpg" alt="">
+</a>
+<a href="#">
+<span>Radio Universe</span>
+</a>
+</div>
+</div>
+<div class="c-carousel__slide glide__slide">
+<div class="c-card c-card-book ">
+<a href="#">
+<img class="o-image" loading="lazy" src="./assets/book-14.jpg" alt="">
+</a>
+<a href="#">
+<span>Friction</span>
+</a>
+</div>
+</div>
+<div class="c-carousel__slide glide__slide">
+<div class="c-card c-card-book ">
+<a href="#">
+<img class="o-image" loading="lazy" src="./assets/book-15.jpg" alt="">
+</a>
+<a href="#">
+<span>Physics Fixes All the Facts</span>
+</a>
+</div>
+</div>
+<div class="c-carousel__slide glide__slide">
+<div class="c-card c-card-book ">
+<a href="#">
+<img class="o-image" loading="lazy" src="./assets/book-16.jpg" alt="">
+</a>
+<a href="#">
+<span>Is Earth Exceptional?</span>
+</a>
+</div>
+</div>
+<div class="c-carousel__slide glide__slide">
+<div class="c-card c-card-book ">
+<a href="#">
+<img class="o-image" loading="lazy" src="./assets/book-17.jpg" alt="">
+</a>
+<a href="#">
+<span>The Universal Timekeepers</span>
+</a>
+</div>
+</div>
+<div class="c-carousel__slide glide__slide">
+<div class="c-card c-card-book ">
+<a href="#">
+<img class="o-image" loading="lazy" src="./assets/book-18.jpg" alt="">
+</a>
+<a href="#">
+<span>Einstein's Fridge</span>
+</a>
+</div>
+</div>
+<div class="c-carousel__slide glide__slide">
+<div class="c-card c-card-book ">
+<a href="#">
+<img class="o-image" loading="lazy" src="./assets/book-19.jpg" alt="">
+</a>
+<a href="#">
+<span>Molecular Storms</span>
+</a>
+</div>
+</div>
+<div class="c-carousel__slide glide__slide">
+<div class="c-card c-card-book ">
+<a href="#">
+<img class="o-image" loading="lazy" src="./assets/book-20.jpg" alt="">
+</a>
+<a href="#">
+<span>The Magick of Physics</span>
+</a>
+</div>
+</div>
+<div class="c-carousel__slide glide__slide">
+<div class="c-card c-card-book ">
+<a href="#"><svg class="o-image" width="750" height="1124" viewBox="0 0 750 1124" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="750" height="1123" transform="translate(0 0.520508)" fill="#264758"></rect>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M202.247 447.378V415.678L304.529 469.489V682.041L274.882 666.444V485.592L202.247 447.378Z" fill="#FAFAFA"></path>
+<path d="M123.225 440.837V653.389L225.508 707.2V494.647L123.225 440.837Z" fill="#FAFAFA"></path>
+<path d="M390.434 595.299C390.434 586.606 385.808 581.716 376.102 580.177C384.085 578.275 387.622 573.838 387.622 566.594C387.622 555.999 381.091 551.381 365.67 551.381H340.907V556.633H346.349C347.347 556.633 347.801 557.176 347.801 558.806V603.992C347.801 605.622 347.347 606.256 346.349 606.256H340.907V611.508H366.305C382.905 611.508 390.434 606.346 390.434 595.299ZM356.509 578.365V556.633H365.489C374.832 556.633 378.551 559.711 378.551 567.59C378.551 575.287 374.106 578.365 364.31 578.365H356.509ZM356.509 583.165H366.94C376.737 583.165 381.182 586.606 381.182 594.937C381.182 602.905 377.009 606.256 366.578 606.256H356.509V583.165Z" fill="#FAFAFA"></path>
+<path d="M424.62 612.595C442.127 612.595 454.463 600.279 454.463 581.535C454.463 562.79 442.852 550.294 424.983 550.294C407.476 550.294 394.958 562.79 394.958 581.535C394.958 600.189 406.568 612.595 424.62 612.595ZM424.71 606.618C412.102 606.618 404.119 598.468 404.119 583.074V579.995C404.119 564.601 412.192 556.27 424.892 556.27C437.41 556.27 445.483 564.601 445.483 579.995V583.074C445.483 598.559 437.41 606.618 424.71 606.618Z" fill="#FAFAFA"></path>
+<path d="M488.666 612.595C506.173 612.595 518.509 600.279 518.509 581.535C518.509 562.79 506.898 550.294 489.029 550.294C471.522 550.294 459.004 562.79 459.004 581.535C459.004 600.189 470.614 612.595 488.666 612.595ZM488.756 606.618C476.148 606.618 468.165 598.468 468.165 583.074V579.995C468.165 564.601 476.238 556.27 488.938 556.27C501.456 556.27 509.529 564.601 509.529 579.995V583.074C509.529 598.559 501.456 606.618 488.756 606.618Z" fill="#FAFAFA"></path>
+<path d="M522.415 611.508H545.001V606.256H539.559C538.561 606.256 538.107 605.803 538.107 603.992V593.307L548.902 581.354L563.234 604.535C563.688 605.35 563.597 606.256 562.418 606.256H556.522V611.508H580.741V606.256H576.659C574.936 606.256 574.391 605.622 573.394 604.083L555.433 575.106L570.854 558.534C572.214 557.085 572.94 556.542 574.663 556.633H578.927V551.381H556.068V556.633H562.055C563.415 556.633 563.688 557.991 562.69 558.987L538.107 585.972V558.806C538.107 556.995 538.561 556.633 539.559 556.633H545.001V551.381H522.415V556.633H527.857C528.855 556.633 529.309 556.995 529.309 558.806V603.992C529.309 605.803 528.855 606.256 527.857 606.256H522.415V611.508Z" fill="#FAFAFA"></path>
+<path d="M604.618 612.595C618.406 612.595 626.661 605.169 626.661 594.303C626.661 583.165 617.771 579.633 606.886 577.188C597.271 575.015 592.372 572.932 592.372 566.322C592.372 559.802 597.452 555.999 605.979 555.999C610.242 555.999 614.596 556.814 617.68 557.991V569.038H624.665V554.55C619.132 551.833 612.873 550.294 605.979 550.294C592.463 550.294 583.936 557.267 583.936 568.405C583.936 578.728 591.193 582.893 602.35 585.338C612.238 587.602 618.043 589.504 618.043 596.748C618.043 603.268 612.782 606.89 604.981 606.89C599.629 606.89 594.64 605.984 590.83 604.354V593.488H583.755V607.524C589.651 610.784 597.089 612.595 604.618 612.595Z" fill="#FAFAFA"></path>
+<path d="M340.907 471.632V476.83H346.563C347.551 476.83 347.999 477.189 347.999 478.981V523.795C347.999 525.587 347.551 525.946 346.563 525.946H340.907V531.144H360.659V525.946H355.002C354.015 525.946 353.566 525.587 353.566 523.795V481.491L390.915 531.323H396.661V478.981C396.661 477.189 397.02 476.83 398.098 476.83H403.754V471.632H384.002V476.83H389.658C390.646 476.83 391.005 477.189 391.005 478.981V516.804L357.247 471.632H340.907Z" fill="#FAFAFA"></path>
+<path d="M406.836 531.144H453.971V517.521H448.225L447.507 523.615C447.148 525.677 446.25 525.946 443.467 525.946H422.278V503.539H434.668C436.374 503.539 436.913 504.256 436.913 505.959V509.903H442.03V492.156H436.913V496.19C436.913 497.893 436.374 498.43 434.668 498.43H422.278V476.83H441.671C444.365 476.83 445.352 477.278 445.711 479.16L446.43 485.255H452.176V471.632H406.836V476.83H412.223C413.21 476.83 413.659 477.189 413.659 478.981V523.795C413.659 525.587 413.21 525.946 412.223 525.946H406.836V531.144Z" fill="#FAFAFA"></path>
+<path d="M479.871 531.323H485.797L501.329 485.434L516.861 531.323H522.787L538.499 479.16C538.947 477.278 539.666 476.83 541.102 476.83H546.13V471.632H525.39V476.83H531.406C532.573 476.83 533.022 477.278 532.573 478.981L521.171 517.969L507.524 478.533C507.165 477.368 507.614 476.83 508.511 476.83H514.886V471.632H491.004V476.83H497.199C498.187 476.83 498.456 477.278 498.097 478.533L484.719 517.969L473.048 478.981C472.509 477.278 472.958 476.83 474.305 476.83H479.512V471.632H457.156V476.83H461.915C463.082 476.83 463.71 477.368 464.339 479.16L479.871 531.323Z" fill="#FAFAFA"></path>
+<path d="M381.825 672.167V632.212H375.824V662.163L354.042 632.212H347.861V672.167H353.862V641.497L376.004 672.167H381.825Z" fill="#FAFAFA"></path>
+<path d="M417.581 672.167V666.896H396.699V654.436H417.161V649.164H396.699V637.483H417.581V632.212H390.698V672.167H417.581Z" fill="#FAFAFA"></path>
+<path d="M440.878 672.167V637.483H453.24V632.212H422.456V637.483H434.878V672.167H440.878Z" fill="#FAFAFA"></path>
+<path d="M496.579 672.167L507.981 632.212H501.26L492.979 664.26L484.278 632.212H479.417L470.656 664.26L462.375 632.212H455.655L467.116 672.167H473.537L481.818 641.317L490.159 672.167H496.579Z" fill="#FAFAFA"></path>
+<path d="M510.204 652.219C510.204 664.08 518.425 672.886 530.366 672.886C542.308 672.886 550.529 664.08 550.529 652.219C550.529 640.359 542.308 631.553 530.366 631.553C518.425 631.553 510.204 640.359 510.204 652.219ZM544.348 652.219C544.348 660.965 538.827 667.555 530.366 667.555C521.785 667.555 516.385 660.965 516.385 652.219C516.385 643.414 521.785 636.884 530.366 636.884C538.827 636.884 544.348 643.414 544.348 652.219Z" fill="#FAFAFA"></path>
+<path d="M587.772 672.167L577.511 656.173C582.611 655.514 587.472 651.68 587.472 644.492C587.472 637.124 582.251 632.212 574.63 632.212H557.768V672.167H563.769V656.772H571.27L580.811 672.167H587.772ZM581.291 644.492C581.291 648.685 578.171 651.501 573.85 651.501H563.769V637.483H573.85C578.171 637.483 581.291 640.299 581.291 644.492Z" fill="#FAFAFA"></path>
+<path d="M626.366 672.167L608.544 651.141L625.046 632.212H617.605L600.863 652.04V632.212H594.863V672.167H600.863V659.048L604.644 654.795L618.925 672.167H626.366Z" fill="#FAFAFA"></path>
+</svg>
+</a>
+<a href="#">
+<span>The Evolution of Everything</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</section>
+</div>
+</div>
+</div>
+<footer class="c-footer px-5">
+<div class="container mx-auto relative">
+<div class="md:flex space-y-4 md:space-y-0">
+<div class="md:w-1/4">
+<h3 class="font-head font-normal text-2xl uppercase">About</h3>
+<ul class="py-2 text-base space-y-1">
+<li>
+<a class="o-link" href="#">About the NBN</a>
+</li>
+<li>
+<a class="o-link" href="#">FAQ</a>
+</li>
+<li>
+<a class="o-link" href="#">Partner with the NBN</a>
+</li>
+<li>
+<a class="o-link" href="#">Advertise on the NBN</a>
+</li>
+<li>
+<a class="o-link" href="#">Licensing NBN Content</a>
+</li>
+<li>
+<a class="o-link" href="#">Contact Us</a>
+</li>
+</ul>
+</div>
+<div class="md:w-1/4 text-xl">
+<h3 class="font-head font-normal text-2xl uppercase">Hosts</h3>
+<ul class="py-2 text-base space-y-1">
+<li>
+<a class="o-link" href="#">Learn More About Hosting</a>
+</li>
+<li>
+<a class="o-link" href="#">Host Login</a>
+</li>
+<li>
+<a class="o-link" href="#">Become an NBN Host</a>
+</li>
+<li>
+<a class="o-link" href="#">Launch an NBN Channel</a>
+</li>
+</ul>
+</div>
+<div class="md:w-1/4 space-y-8">
+<div>
+<h3 class=" font-head font-normal text-2xl uppercase">Authors</h3>
+<ul class="py-2 text-base space-y-1">
+<li>
+<a class="o-link" href="#">Pitch us your book!</a>
+</li>
+</ul>
+</div>
+<div>
+<h3 class="font-head font-normal text-2xl uppercase">Teachers</h3>
+<ul class="py-2 text-base">
+<li>
+<a class="o-link" href="#">Use the NBN in your classroom</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="md:w-1/4 space-y-4">
+<div class="block">
+<a href="#" class="o-button text-center">Subscribe to Newsletter</a>
+</div>
+<div class="block">
+<a class="o-link underline" href="#">hello@newbooksnetwork.com</a>
+</div>
+<div class="c-social-links">
+<a class="o-link c-social-links__item" href="#">
+<span class="o-icon o-icon--md">
+<svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.7662 3.28904C1.36575 3.37576 0.2626 4.47014 0.153553 5.86902C0.0723865 6.91025 0 8.11592 0 9.10449C0 10.0931 0.0723865 11.2988 0.153553 12.34C0.2626 13.7388 1.36575 14.8332 2.7662 14.9199C4.26406 15.0127 6.40255 15.1045 9 15.1045C11.5975 15.1045 13.736 15.0127 15.2338 14.9199C16.6343 14.8332 17.7374 13.7388 17.8465 12.34C17.9276 11.2988 18 10.0931 18 9.10449C18 8.11592 17.9276 6.91025 17.8465 5.86902C17.7374 4.47014 16.6343 3.37576 15.2338 3.28904C13.736 3.19628 11.5975 3.10449 9 3.10449C6.40255 3.10449 4.26406 3.19628 2.7662 3.28904ZM11.064 8.48034L8.66603 6.88174C8.16765 6.54946 7.5 6.90676 7.5 7.50578V10.703C7.5 11.302 8.16765 11.6593 8.66603 11.327L11.064 9.72842C11.5093 9.43157 11.5093 8.77719 11.064 8.48034Z" fill="#101010"></path>
+</svg>
+</span>
+</a>
+<a class="o-link c-social-links__item" href="#">
+<span class="o-icon o-icon--md">
+<svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.829542 0.767578L5.22939 7.11352L0.801758 12.273H1.79824L5.67462 7.7558L8.80664 12.273H12.1977L7.5503 5.57015L11.6715 0.767578H10.675L7.10507 4.92786L4.22061 0.767578H0.829542ZM2.29494 1.55935H3.85281L10.7321 11.4811H9.17421L2.29494 1.55935Z" fill="#101010"></path>
+</svg>
+</span>
+</a>
+<a class="o-link c-social-links__item" href="#">
+<span class="o-icon o-icon--md">
+<svg width="16" height="16" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#ffffff"><path d="M17,3H7C4.791,3,3,4.791,3,7v10c0,2.209,1.791,4,4,4h5.621v-6.961h-2.343v-2.725h2.343V9.309 c0-2.324,1.421-3.591,3.495-3.591c0.699-0.002,1.397,0.034,2.092,0.105v2.43h-1.428c-1.13,0-1.35,0.534-1.35,1.322v1.735h2.7 l-0.351,2.725h-2.365V21H17c2.209,0,4-1.791,4-4V7C21,4.791,19.209,3,17,3z" fill="#ffffff"></path></svg>
+</span>
+</a>
+<a class="o-link c-social-links__item c-social-links__item--with-text" href="#">
+<span class="o-icon o-icon--md">
+<svg width="15" height="11" viewBox="0 0 15 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="2.06055" height="10.959" fill="#1F2432"></rect>
+<circle cx="7.45044" cy="4.1355" r="4.1355" fill="#1F2432"></circle>
+</svg>
+<span>Support Us on Patreon</span>
+</span>
+</a>
+</div>
+<p class="text-sm">© 2026 The New Books Network, all rights reserved.</p>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<script src="https://cdn.fastcomments.com/js/embed-v2.min.js"></script>
+<script src="./demo.js"></script>
+</body>
+</html>

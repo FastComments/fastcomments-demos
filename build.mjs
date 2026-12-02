@@ -52,6 +52,8 @@ const TMP_DEMOS = [
     { slug: 'newsuk-thesun', deps: [] },
     // Copy of a sounderatheart.com gamethread with our widget in place of Coral (Sounder at Heart sandbox); static, no deps.
     { slug: 'sounderatheart', deps: [] },
+    // Copy of a newbooksnetwork.com episode page with our widget in place of Disqus (New Books Network sales demo); static, no deps.
+    { slug: 'newbooksnetwork', deps: [] },
     // Showcase of tech-oriented customers and their most discussed pages; static, rendered from customers.json.
     { slug: 'tech-customers', deps: [] },
     // Showcase of news publisher customers and their most discussed pages; static, rendered from customers.json.

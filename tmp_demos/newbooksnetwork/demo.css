@@ -1,0 +1,37 @@
+/* Demo-only additions on top of the copied site CSS. */
+.fc-demo-bar {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding: 12px 24px;
+    background: #F5F5F5;
+    color: #111;
+    border-bottom: 1px solid #D9D9D9;
+    font-size: 16px;
+}
+.fc-demo-bar img { flex: none; width: 26px; height: 30px; }
+.fc-demo-bar p { flex: 1 1 420px; margin: 0; line-height: 1.45; }
+.fc-demo-bar__controls { flex: 0 1 auto; display: flex; align-items: center; gap: 8px 12px; flex-wrap: wrap; }
+.fc-demo-bar label { margin: 0; color: inherit; font-size: inherit; font-weight: 700; text-transform: none; }
+.fc-demo-bar select {
+    width: auto;
+    font: inherit;
+    padding: 6px 10px;
+    border: 1px solid #BBB;
+    border-radius: 4px;
+    background: #FFF;
+    color: inherit;
+}
+
+/* Native scrolling in place of the site's Glide carousel. */
+.c-carousel .glide__track { overflow-x: auto; scrollbar-width: none; }
+.c-carousel .glide__track::-webkit-scrollbar { display: none; }
+.c-carousel .glide__slides { width: max-content; overflow: visible; gap: 25px; transform: none; touch-action: auto; }
+.c-carousel .glide__slide { max-width: 160px; }
+
+.c-episode-post__comments { min-width: 0; }
+
+@media (max-width: 600px) {
+    .fc-demo-bar { padding: 12px 20px; }
+}
