@@ -54,6 +54,8 @@ const TMP_DEMOS = [
     { slug: 'sounderatheart', deps: [] },
     // Copy of a newbooksnetwork.com episode page with our widget in place of Disqus (New Books Network sales demo); static, no deps.
     { slug: 'newbooksnetwork', deps: [] },
+    // Copy of a hothardware.com review with our widget in place of OpenWeb (HotHardware sandbox); static, no deps.
+    { slug: 'hothardware', deps: [] },
     // Showcase of tech-oriented customers and their most discussed pages; static, rendered from customers.json.
     { slug: 'tech-customers', deps: [] },
     // Showcase of news publisher customers and their most discussed pages; static, rendered from customers.json.
