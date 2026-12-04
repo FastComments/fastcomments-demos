@@ -1,0 +1,10 @@
+{
+  "name": "fastcomments-tmp-demo-thelead",
+  "description": "Static copy of a theleadsm.com article with the FastComments widget in place of Disqus (served at /tmp_demos/thelead)",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}

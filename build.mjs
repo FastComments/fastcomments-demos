@@ -56,6 +56,8 @@ const TMP_DEMOS = [
     { slug: 'newbooksnetwork', deps: [] },
     // Copy of a hothardware.com review with our widget in place of OpenWeb (HotHardware sandbox); static, no deps.
     { slug: 'hothardware', deps: [] },
+    // Copy of a theleadsm.com article with our widget in place of Disqus, real thread loaded (The Lead sandbox); static, no deps.
+    { slug: 'thelead', deps: [] },
     // Showcase of tech-oriented customers and their most discussed pages; static, rendered from customers.json.
     { slug: 'tech-customers', deps: [] },
     // Showcase of news publisher customers and their most discussed pages; static, rendered from customers.json.
