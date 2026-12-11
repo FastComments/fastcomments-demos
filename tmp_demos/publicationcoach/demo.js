@@ -35,6 +35,7 @@
         if (readerSelect.value !== 'sso') {
             // Guests can post with just a name, like the site allows on Disqus today.
             config.allowAnon = true;
+            config.disableEmailInputs = true;
         }
         if (readerSelect.value === 'sso') {
             var persona = PERSONAS[personaIndex];
