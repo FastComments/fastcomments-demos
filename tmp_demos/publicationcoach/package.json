@@ -1,0 +1,10 @@
+{
+  "name": "fastcomments-tmp-demo-publicationcoach",
+  "description": "Static copy of a publicationcoach.com post with the FastComments widget in place of Disqus (served at /tmp_demos/publicationcoach)",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}
