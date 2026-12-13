@@ -60,6 +60,8 @@ const TMP_DEMOS = [
     { slug: 'thelead', deps: [] },
     // Copy of a publicationcoach.com post with our widget in place of Disqus (Publication Coach sandbox); static, no deps.
     { slug: 'publicationcoach', deps: [] },
+    // Hebrew right-to-left article page with our widget as its comment section (Israel Hayom sandbox); static, no deps.
+    { slug: 'israelhayom', deps: [] },
     // Showcase of tech-oriented customers and their most discussed pages; static, rendered from customers.json.
     { slug: 'tech-customers', deps: [] },
     // Showcase of news publisher customers and their most discussed pages; static, rendered from customers.json.
