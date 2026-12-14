@@ -32,7 +32,7 @@
             tenantId: TENANT_ID,
             urlId: URL_ID,
             url: PAGE_URL,
-            locale: 'he_il',
+            locale: 'he', // exact id: only 'he' turns on right-to-left layout
             hasDarkBackground: dark
         };
         if (readerSelect.value === 'sso') {
