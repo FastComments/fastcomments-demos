@@ -1,0 +1,10 @@
+{
+  "name": "fastcomments-tmp-demo-hebrew-garden",
+  "description": "Hebrew right-to-left note page with the FastComments widget in the he locale (served at /tmp_demos/hebrew-garden)",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}

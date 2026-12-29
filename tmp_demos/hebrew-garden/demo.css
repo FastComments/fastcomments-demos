@@ -1,0 +1,118 @@
+/* Right-to-left note page; logical properties only so the layout follows the document direction. */
+:root {
+    --bg: #fbfaf6;
+    --text: #23281f;
+    --muted: #5c6654;
+    --accent: #3f6b3a;
+    --line: #dcd9cd;
+}
+
+body.fc-dark {
+    --bg: #171a15;
+    --text: #e9ecdf;
+    --muted: #a9b39f;
+    --accent: #9bc88f;
+    --line: #333a2e;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", "Arial Hebrew", "Noto Sans Hebrew", Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.75;
+}
+
+.site-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 24px;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 28px 20px 18px;
+    border-block-end: 1px solid var(--line);
+}
+
+.site-name {
+    color: var(--accent);
+    font-size: 22px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.site-nav {
+    display: flex;
+    gap: 20px;
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.note {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 28px 20px 80px;
+}
+
+.breadcrumb,
+.meta {
+    margin: 0;
+    color: var(--muted);
+    font-size: 16px;
+}
+
+h1 {
+    margin: 10px 0 8px;
+    font-size: 36px;
+    line-height: 1.3;
+}
+
+.meta {
+    margin-block-end: 28px;
+}
+
+.demo-note {
+    margin-block-start: 36px;
+    padding: 14px 18px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.comments {
+    margin-block-start: 44px;
+}
+
+.comments-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-block-end: 12px;
+}
+
+h2 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.scheme {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+}
+
+.scheme select {
+    padding: 4px 8px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--bg);
+    color: var(--text);
+    font: inherit;
+}

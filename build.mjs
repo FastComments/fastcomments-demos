@@ -62,6 +62,8 @@ const TMP_DEMOS = [
     { slug: 'publicationcoach', deps: [] },
     // Hebrew right-to-left article page with our widget as its comment section (Israel Hayom sandbox); static, no deps.
     { slug: 'israelhayom', deps: [] },
+    // Generic Hebrew right-to-left note page showing the widget in the he locale; static, no deps.
+    { slug: 'hebrew-garden', deps: [] },
     // Showcase of tech-oriented customers and their most discussed pages; static, rendered from customers.json.
     { slug: 'tech-customers', deps: [] },
     // Showcase of news publisher customers and their most discussed pages; static, rendered from customers.json.
