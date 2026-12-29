@@ -6,7 +6,8 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const DIST = resolve(ROOT, 'dist');
-const ENTRIES = ['index.html', 'demo.css', 'demo.js'];
+// The CSV lists the commenter-facing widget strings, English next to Hebrew, for translation review.
+const ENTRIES = ['index.html', 'demo.css', 'demo.js', 'fastcomments-widget-hebrew.csv'];
 
 rmSync(DIST, { recursive: true, force: true });
 mkdirSync(DIST, { recursive: true });
